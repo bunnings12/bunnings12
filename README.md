@@ -10,10 +10,3 @@ Independent builder based in **Christchurch, New Zealand**, focused on local AI 
 ### Links
 - X: [@BuiltByLime](https://x.com/BuiltByLime)
 - Live App: [LimeMaps](https://nz-osint.apps.grok.bot)
-
-
-
-
-
-
-
