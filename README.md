@@ -17,5 +17,3 @@ Independent builder based in **Christchurch, New Zealand**, focused on local AI 
 
 
 
-
-
