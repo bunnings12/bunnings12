@@ -8,7 +8,6 @@ Independent builder based in **Christchurch, New Zealand**, focused on local AI 
   - **Newsroom:** A Journalist for writing stories, and a News Researcher that briefs me on local news from free public feeds, with a source link on every item.
   - **Security Guard:** Watches what the separate install watcher records and flags new or unusual installs.
 - **LimeMaps (Southern Pulse)** — Real-time OSINT & tracking web app, now covering **Europe as well as New Zealand** ([nz-osint.apps.grok.bot](https://nz-osint.apps.grok.bot)), featuring live ADS-B aircraft tracking, maritime traffic, earthquakes, weather layers, and historical Time Travel playback.
-- **Local AI setups** — Running Odysseus with PewDiePie's Ajax model fully local on my RTX 3060.
 - **Off-Grid Disaster Relief Engineering** — Modular, climate-tiered rapid-deployment relief pod concepts designed around WHO/Sphere water targets and IEC electrical standards.
 
 ### Links
